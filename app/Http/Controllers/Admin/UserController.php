@@ -81,11 +81,11 @@ class UserController extends Controller
             'password' => 'nullable|min:4',
             'role' => 'required|in:Admin,Petugas,Pimpinan'
         ]);
-    
+
         $data = [
             'name' => $request->name,
             'username' => $request->username,
-            'role' => $request->role,
+            'role' => $request->role
         ];
     
         if ($request->filled('password')) {
